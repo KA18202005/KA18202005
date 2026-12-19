@@ -4,7 +4,6 @@
 
 <h1 align="center">Hi 👋, I'm Kavya Agarwal</h1>
 
-
 <h3 align="center">
 AI/ML Engineer • Full Stack Developer • Problem Solver
 </h3>
