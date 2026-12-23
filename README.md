@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B+I'm+Kavya+Agarwal;AI%2FML+Engineer;Full+Stack+Developer;Building+AI-Powered+Applications;1400%2B+DSA+Problems+%7C+2000%2B+LeetCode+Rating" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B+I'm+Kavya+Agarwal;AI%2FML+Engineer;Full+Stack+Developer;Building+AI-Powered+Applications;1500%2B+DSA+Problems+%7C+2000%2B+LeetCode+Rating" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Kavya Agarwal</h1>
@@ -35,7 +35,7 @@ Building AI-powered and full-stack applications using LLMs, RAG, AI Agents, Fast
 - 🧠 Working with **LangChain, LangGraph, Gemini, vector databases, and AI workflows**
 - 🏆 **Final Round — Odoo Hackathon 2026**, Team Leader
 - ⭐ **2000+ LeetCode Contest Rating**
-- 💡 **1400+ DSA Problems Solved**
+- 💡 **1500+ DSA Problems Solved**
 - 📊 Current CGPA: **8.77/10**
 - 🎯 Interested in **AI/ML Engineering, Full Stack Development, and intelligent software systems**
 
