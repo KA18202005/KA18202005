@@ -24,7 +24,6 @@ Building AI-powered and full-stack applications using LLMs, RAG, AI Agents, Fast
   </a>
 </p>
 
-
 ---
 
 # 🚀 About Me
